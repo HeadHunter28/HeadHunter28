@@ -25,13 +25,14 @@ server that LLM agents query directly.
 
 - **[DocQueryBot](https://llmdocbot.streamlit.app/)** — RAG bot that accepts any document
   (PDF / DOCX / CSV / XLS) and answers questions about it. Deployed on Streamlit.
-  [[source](https://github.com/HeadHunter28/LLMDocumentQueryBot)]
-- **[UFC Fight Prediction App](https://github.com/HeadHunter28/UFC-MMA-App)** — prediction app
-  over three decades of fight data
-- **[UFC Events, 1993–2023](https://github.com/HeadHunter28/UFC-Events-Data-project)** —
+  [[source](https://github.com/HeadHunter28/llm-document-query-bot)]
+- **[UFC Events, 1993–2023](https://github.com/HeadHunter28/ufc-events-data-analysis)** —
   exploratory analysis with a full written report
-- **[DNS Attack Detection](https://github.com/HeadHunter28/DNS_Attack_Detection_MajPro)** —
+- **[DNS Attack Detection](https://github.com/HeadHunter28/dns-attack-detection)** —
   ML-based detection of malicious DNS traffic
+- **[Research Papers](https://github.com/HeadHunter28/research_papers)** — a curated reading
+  map of AI/ML research, from the foundational papers to current work, with notes on why each
+  one matters
 
 <!-- Uncomment each line below once the repo is public / pushed — see GITHUB_FIX.md
 - **[Self-Healing ML System](https://github.com/HeadHunter28/self-healing-ml-system)** — fraud-detection pipeline with drift detection, automatic retraining on threshold breach, and REST scoring with health monitoring
